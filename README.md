@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0070-climbing-stairs](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0189-rotate-array) |
 ## Recursion
 |  |
 | ------- |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
+| [0189-rotate-array](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0198-house-robber) |
 | [0485-max-consecutive-ones](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -55,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0143-reorder-list](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0143-reorder-list) |
+| [0189-rotate-array](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0189-rotate-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Varshitha39/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
