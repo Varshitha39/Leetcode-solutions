@@ -5,18 +5,18 @@ class Solution(object):
         :type t: str
         :rtype: bool
         """
-        res=[]
-        stack=[]
-        for char in s:
-            if char=="#":
-                if stack:
-                    stack.pop()
+        l1=[]
+        l2=[]
+        for i in s:
+            if i=="#":
+                if l1:
+                    l1.pop()
             else:
-                stack.append(char)
-        for char in t:
-            if char=="#":
-                if res:
-                    res.pop()
+                l1.append(i)
+        for j in t:
+            if j=="#":
+                if l2:
+                    l2.pop()
             else:
-                res.append(char)
-        return stack==res
+                l2.append(j)
+        return l1==l2
