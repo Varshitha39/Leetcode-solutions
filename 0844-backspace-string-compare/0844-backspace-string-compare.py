@@ -5,13 +5,18 @@ class Solution(object):
         :type t: str
         :rtype: bool
         """
-        def process(string):
-            stack=[]
-            for i in string:
-                if i=="#":
-                    if stack:
-                        stack.pop()
-                else:
-                    stack.append(i)
-            return stack
-        return process(s)==process(t)
+        res=[]
+        stack=[]
+        for char in s:
+            if char=="#":
+                if stack:
+                    stack.pop()
+            else:
+                stack.append(char)
+        for char in t:
+            if char=="#":
+                if res:
+                    res.pop()
+            else:
+                res.append(char)
+        return stack==res
