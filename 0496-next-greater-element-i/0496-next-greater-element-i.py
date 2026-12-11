@@ -9,7 +9,8 @@ class Solution(object):
         d={}
         for i in nums2:
             while stack and stack[-1] < i:
-                d[stack.pop()]=i
+                val=stack.pop()
+                d[val]=i
             stack.append(i)
         ans = []
         for i in nums1:
