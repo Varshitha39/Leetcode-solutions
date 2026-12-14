@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
 | [1844-replace-all-digits-with-characters](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Varshitha39/Leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Varshitha39/Leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Tree
 |  |
@@ -207,4 +208,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0215-kth-largest-element-in-an-array) |
+## Backtracking
+|  |
+| ------- |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Varshitha39/Leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
+## Bit Manipulation
+|  |
+| ------- |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/Varshitha39/Leetcode-solutions/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 <!---LeetCode Topics End-->
