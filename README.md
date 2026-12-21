@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0207-course-schedule](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0543-diameter-of-binary-tree) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0111-minimum-depth-of-binary-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0111-minimum-depth-of-binary-tree) |
+| [0207-course-schedule](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0207-course-schedule) |
 | [0226-invert-binary-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0226-invert-binary-tree) |
 | [0404-sum-of-left-leaves](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0404-sum-of-left-leaves) |
 | [0841-keys-and-rooms](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0207-course-schedule) |
 | [0841-keys-and-rooms](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0841-keys-and-rooms) |
 | [0997-find-the-town-judge](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0997-find-the-town-judge) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
@@ -274,5 +277,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Directed Acyclic Graph
 |  |
 | ------- |
+| [0207-course-schedule](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0207-course-schedule) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+## Topological Sort
+|  |
+| ------- |
+| [0207-course-schedule](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0207-course-schedule) |
 <!---LeetCode Topics End-->
