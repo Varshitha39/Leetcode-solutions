@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
 | [1652-defuse-the-bomb](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1652-defuse-the-bomb) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Varshitha39/Leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 | [2104-sum-of-subarray-ranges](https://github.com/Varshitha39/Leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Varshitha39/Leetcode-solutions/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 ## Two Pointers
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0844-backspace-string-compare](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
+| [2073-time-needed-to-buy-tickets](https://github.com/Varshitha39/Leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 ## Sliding Window
 |  |
 | ------- |
@@ -314,4 +316,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0005-longest-palindromic-substring) |
+## Queue
+|  |
+| ------- |
+| [2073-time-needed-to-buy-tickets](https://github.com/Varshitha39/Leetcode-solutions/tree/master/2073-time-needed-to-buy-tickets) |
 <!---LeetCode Topics End-->
