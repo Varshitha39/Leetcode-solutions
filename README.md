@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0071-simplify-path](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0071-simplify-path) |
 | [0394-decode-string](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0451-sort-characters-by-frequency](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0680-valid-palindrome-ii](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0155-min-stack) |
 | [0394-decode-string](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0394-decode-string) |
+| [0402-remove-k-digits](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0844-backspace-string-compare) |
@@ -166,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [1574-shortest-subarray-to-be-removed-to-make-array-sorted](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1574-shortest-subarray-to-be-removed-to-make-array-sorted) |
@@ -238,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0402-remove-k-digits](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
 | [0881-boats-to-save-people](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0881-boats-to-save-people) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Varshitha39/Leetcode-solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
