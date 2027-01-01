@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0098-validate-binary-search-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0098-validate-binary-search-tree) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0938-range-sum-of-bst) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Varshitha39/Leetcode-solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -373,4 +374,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0182-duplicate-emails](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0182-duplicate-emails) |
 | [0596-classes-with-at-least-5-students](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0596-classes-with-at-least-5-students) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Varshitha39/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
